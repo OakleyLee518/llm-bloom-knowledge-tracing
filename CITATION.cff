@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the article given under preferred-citation."
+title: "LLM-Based Bloom Annotation for Knowledge Tracing: code, results and labels"
+type: software
+version: "1.0.0"
+date-released: "2026-12-31"
+license: MIT
+repository-code: "https://github.com/OakleyLee518/llm-bloom-knowledge-tracing"
+authors:
+  - family-names: "Lee"
+    given-names: "Liu Cheng"
+    affiliation: "Kyushu University"
+  - family-names: "Arakawa"
+    given-names: "Yutaka"
+    affiliation: "Kyushu University"
+  - family-names: "Mine"
+    given-names: "Tsunenori"
+    affiliation: "Kyushu University"
+preferred-citation:
+  type: article
+  title: "Integrating Bloom's Taxonomy into Knowledge Tracing: An Empirical Study of LLM-Based Cognitive Demand Annotation"
+  authors:
+    - family-names: "Lee"
+      given-names: "Liu Cheng"
+    - family-names: "Arakawa"
+      given-names: "Yutaka"
+    - family-names: "Mine"
+      given-names: "Tsunenori"
+  journal: "Cogent Education"
+  year: 2026
+  doi: "10.1080/2331186X.2026.2785874"

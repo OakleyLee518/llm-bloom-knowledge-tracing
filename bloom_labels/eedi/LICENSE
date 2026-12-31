@@ -1,0 +1,19 @@
+Eedi-2020 Bloom labels (direct_majority.csv, reflective_majority.csv,
+direct_kappa_matrix.csv and reflective_kappa_matrix.csv in this folder)
+
+Copyright (c) 2026 Liu Cheng Lee, Yutaka Arakawa, Tsunenori Mine
+
+These files are licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International License (CC BY-NC-SA 4.0).
+Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+The files are shared with the permission of Eedi, granted on 8 December 2026 on the
+condition that the cognitive-level labels are shared under a Creative Commons
+Attribution-NonCommercial-ShareAlike licence.
+
+This licence applies only to the files in this folder. It does not change the licence of
+the original Eedi NeurIPS 2020 Education Challenge dataset (CC BY-NC-ND 4.0). No original
+question images, question text or student responses are included.
+
+The repository-level MIT License does not apply to this folder.
